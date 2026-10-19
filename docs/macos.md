@@ -59,6 +59,7 @@ with 1Password CLI**. Without that, `op` asks for the account password each call
 - **OrbStack** — `brew install --cask orbstack`
 - **XcodeGen** — `brew install xcodegen`
 - **rclone** (Backblaze B2 recordings bucket) — `brew install rclone`, then `rclone config` with the analysis key from the Ubundi Shared 1Password vault. Homebrew builds it without `rclone mount`.
+- **AWS CLI** (Ubundi AWS account, CodeBuild CI) — `brew install awscli`, then `aws configure sso` to sign in through IAM Identity Center. Use SSO, not long-lived access keys.
 
 ## Xcode
 
@@ -144,6 +145,7 @@ ssh <user>@<host>
 ## Sign In
 
 - **GitHub** — `gh auth login`
+- **AWS** — `aws configure sso`, then `aws sso login --profile <profile>`
 - **Claude Code** — `claude /login`
 
 ## Setup
