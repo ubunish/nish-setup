@@ -47,7 +47,9 @@ UBUNTU_STEPS=(
 # xcodegen generates the fm-desktop iOS companion's Xcode project from its
 # project.yml. Xcode itself is absent on purpose: Homebrew cannot install it
 # (App Store only), so it stays a manual step — see docs/macos.md.
-MACOS_FORMULAE=(gh uv python node cloudflare-wrangler jq mermaid-cli starship xcodegen rclone awscli)
+# arduino-cli builds the Pico firmware for the FM-TG1 gripper tactile glove
+# (fm-tactile/gripper-glove/firmware).
+MACOS_FORMULAE=(gh uv python node cloudflare-wrangler jq mermaid-cli starship xcodegen rclone awscli arduino-cli)
 
 MACOS_CASKS=(
   slack
@@ -66,6 +68,10 @@ MACOS_CASKS=(
   # read a secret at run time (`op run -- ./deploy.sh`) instead of keeping a
   # token in a dotfile.
   1password-cli
+  # KiCad opens and exports the glove's boards; FreeCAD opens its STEP parts
+  # (fm-tactile/gripper-glove/electronics, mechanical).
+  kicad
+  freecad
 )
 
 # Foxglove Studio extensions built from source by 35-foxglove-extensions.sh.

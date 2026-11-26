@@ -60,6 +60,9 @@ with 1Password CLI**. Without that, `op` asks for the account password each call
 - **XcodeGen** — `brew install xcodegen`
 - **rclone** (Backblaze B2 recordings bucket) — `brew install rclone`, then `rclone config` with the analysis key from the Ubundi Shared 1Password vault. Homebrew builds it without `rclone mount`.
 - **AWS CLI** (Ubundi AWS account, CodeBuild CI) — `brew install awscli`, then `aws configure sso` to sign in through IAM Identity Center. Use SSO, not long-lived access keys.
+- **KiCad** (boards of the FM-TG1 gripper tactile glove) — `brew install --cask kicad`
+- **FreeCAD** (the glove's STEP parts) — `brew install --cask freecad`
+- **Arduino CLI** (the glove's Pico firmware) — `brew install arduino-cli`
 
 ## Xcode
 
