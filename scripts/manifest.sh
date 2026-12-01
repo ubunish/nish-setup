@@ -72,6 +72,8 @@ MACOS_CASKS=(
   # (fm-tactile/gripper-glove/electronics, mechanical).
   kicad
   freecad
+  # JLCONE: JLCPCB desktop client for quoting, ordering and order tracking.
+  jlcone
 )
 
 # Foxglove Studio extensions built from source by 35-foxglove-extensions.sh.

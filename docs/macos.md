@@ -18,6 +18,7 @@
 - 1Password
 - Spotify
 - Vorssaint
+- JLCONE
 
 ## 1Password
 
@@ -63,6 +64,7 @@ with 1Password CLI**. Without that, `op` asks for the account password each call
 - **KiCad** (boards of the FM-TG1 gripper tactile glove) — `brew install --cask kicad`
 - **FreeCAD** (the glove's STEP parts) — `brew install --cask freecad`
 - **Arduino CLI** (the glove's Pico firmware) — `brew install arduino-cli`
+- **JLCONE** (JLCPCB quoting, ordering and order tracking) — `brew install --cask jlcone`. If already installed from the [DMG](https://jlcone.com/download), run `brew install --cask --adopt jlcone` so Homebrew manages it. Remove with `brew uninstall --cask jlcone`; add `--zap` to also trash app data and preferences.
 
 ## Xcode
 
