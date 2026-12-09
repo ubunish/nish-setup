@@ -52,6 +52,7 @@ with 1Password CLI**. Without that, `op` asks for the account password each call
 
 - **Homebrew** — `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 - **Claude Code** — `curl -fsSL https://claude.ai/install.sh | bash`
+- **Rust** (rustup; builds `zenohd` from source) — `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y`. Use rustup, not `brew install rust`: rustup fetches the toolchain a repo pins in `rust-toolchain.toml` on first build.
 - **GH CLI** — `brew install gh`
 - **UV** (fast Python package installer) — `brew install uv`
 - **Python** — `brew install python`
