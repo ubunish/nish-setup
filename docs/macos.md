@@ -19,6 +19,7 @@
 - Spotify
 - Vorssaint
 - JLCONE
+- Search
 
 ## 1Password
 
@@ -66,6 +67,7 @@ with 1Password CLI**. Without that, `op` asks for the account password each call
 - **FreeCAD** (the glove's STEP parts) — `brew install --cask freecad`
 - **Arduino CLI** (the glove's Pico firmware) — `brew install arduino-cli`
 - **JLCONE** (JLCPCB quoting, ordering and order tracking) — `brew install --cask jlcone`. If already installed from the [DMG](https://jlcone.com/download), run `brew install --cask --adopt jlcone` so Homebrew manages it. Remove with `brew uninstall --cask jlcone`; add `--zap` to also trash app data and preferences.
+- **Search** (small, fast WebKit browser, [driceroland/Search](https://github.com/driceroland/Search)) — `brew install --cask driceroland/tap/search`. Taps `driceroland/tap` on first use.
 
 ## Xcode
 

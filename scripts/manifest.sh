@@ -75,6 +75,9 @@ MACOS_CASKS=(
   freecad
   # JLCONE: JLCPCB desktop client for quoting, ordering and order tracking.
   jlcone
+  # Search: small WebKit browser (github.com/driceroland/Search). Lives in its
+  # own tap, so the full name is listed; `brew install` taps it on first use.
+  driceroland/tap/search
 )
 
 # Foxglove Studio extensions built from source by 35-foxglove-extensions.sh.
