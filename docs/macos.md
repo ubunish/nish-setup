@@ -20,6 +20,7 @@
 - Vorssaint
 - JLCONE
 - Search
+- Claude Duet (DMG download, no cask)
 
 ## 1Password
 
